@@ -1,5 +1,3 @@
-# Windows-11-Workstation-Setup
-A practical IT Support project for setting up and configuring a Windows 11 Enterprise workstation in VMware.
 # Windows 11 Workstation Setup – IT Support Project
 
 This project is a practical IT Support workstation setup project completed as part of my **IT Support Specialist studies at Taitotalo, Finland**.
@@ -74,7 +72,7 @@ The workstation was prepared for a simulated office user environment. The setup 
 
 The full project report is available here:
 
-[View Project Report](report/IT-Support-Workstation-Setup-Report.pdf)
+[View Project Report](https://github.com/MeHer-Niger/Windows-11-Workstation-Setup/blob/main/Workstation%20Setup%20Project%20Report.pdf)
 
 ---
 
